@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>影视仓配置地址_精选接口分享_高清影视点播</title>
+    <meta name="description" content="影视仓配置地址精选推荐，专注分享稳定可用的影视仓接口配置源与详细设置教程。覆盖电视盒子、安卓手机、智能投影等设备，多线路智能切换，支持4K高清流畅播放。每日更新可用配置信息，帮助用户快速完成影视仓配置，畅享海量影视资源。立即访问获取最新配置方案。">
+    <meta name="keywords" content="影视仓配置地址,影视仓最新配置,影视仓接口,影视仓教程,影视仓点播,电视盒子配置,影视仓下载">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    :root{
+        --primary:#6366F1;--primary-light:#818CF8;--primary-dark:#4F46E5;
+        --accent:#A855F7;--bg:#0B0F2A;--bg-card:rgba(255,255,255,0.055);
+        --bg-card-hover:rgba(255,255,255,0.1);--text:#E2E8F0;--text-sub:#94A3B8;
+        --text-dim:#64748B;--radius-card:24px;--radius-pill:70px;
+        --shadow:0 4px 24px rgba(0,0,0,.3);--shadow-hover:0 12px 40px rgba(0,0,0,.45);
+        --t:.3s ease;--content-w:1200px;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif;font-size:17px;line-height:1.9;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    ul{list-style:none}
+    img{max-width:100%}
+    /* ===== 导航栏 ===== */
+    .site-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(11,15,42,.82);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav-inner{max-width:var(--content-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:8px 20px}
+    .logo{display:flex;align-items:center;height:42px;gap:12px;flex-shrink:0}
+    .logo-icon{width:42px;height:42px;border-radius:8px;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .logo-icon svg{width:22px;height:22px;fill:#fff}
+    .logo-text{font-size:20px;font-weight:700;letter-spacing:1px;white-space:nowrap;background:linear-gradient(90deg,var(--primary-light),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .nav-menu{display:flex;align-items:center;gap:28px;list-style:none}
+    .nav-menu a{font-size:15px;color:var(--text-sub);transition:var(--t);position:relative;padding:4px 0}
+    .nav-menu a:hover,.nav-menu a.active{color:#fff}
+    .nav-menu a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:2px;background:var(--primary-light);transition:var(--t)}
+    .nav-menu a:hover::after{width:100%}
+    /* ===== Banner ===== */
+    .hero{min-height:600px;height:65vh;position:relative;display:flex;align-items:center;background:linear-gradient(135deg,#0B0F2A 0%,#131847 50%,#1A1054 100%);overflow:hidden;padding:0 5%;margin-top:58px}
+    .hero::before,.hero::after{content:'';position:absolute;border-radius:50%;filter:blur(80px);opacity:.45;animation:float 12s ease-in-out infinite alternate}
+    .hero::before{width:420px;height:420px;background:radial-gradient(circle,#6366F1,transparent 70%);top:-80px;left:-60px}
+    .hero::after{width:500px;height:500px;background:radial-gradient(circle,#A855F7,transparent 70%);bottom:-100px;right:-80px;animation-delay:-4s}
+    @keyframes float{0%{transform:translateY(0) scale(1)}100%{transform:translateY(30px) scale(1.05)}}
+    .hero-container{max-width:var(--content-w);margin:0 auto;display:flex;align-items:center;gap:60px;position:relative;z-index:2;width:100%}
+    .hero-left{flex:1;animation:fadeUp .8s ease .2s both}
+    .hero-tag{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.15);border-radius:50px;padding:6px 18px;font-size:13px;color:#fff;backdrop-filter:blur(4px);margin-bottom:18px}
+    .hero-tag i{color:var(--primary-light)}
+    .hero-left h1{font-size:clamp(28px,4.2vw,48px);font-weight:800;line-height:1.25;color:#fff;margin-bottom:14px;letter-spacing:1px}
+    .hero-left h1 span{background:linear-gradient(90deg,var(--primary-light),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero-desc{color:rgba(226,232,240,.8);font-size:16px;line-height:1.8;margin-bottom:20px;max-width:520px}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+    .hero-tags span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:50px;padding:4px 14px;font-size:13px;color:#E2E8F0;transition:var(--t)}
+    .hero-tags span:hover{background:var(--primary);border-color:var(--primary)}
+    .hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+    .btn-primary{background:linear-gradient(135deg,var(--primary),var(--accent));border:none;border-radius:50px;padding:12px 32px;font-size:16px;font-weight:600;color:#fff;cursor:pointer;transition:var(--t);box-shadow:0 4px 20px rgba(99,102,241,.35)}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(99,102,241,.5)}
+    .btn-outline{background:transparent;border:2px solid rgba(255,255,255,.35);border-radius:50px;padding:10px 28px;font-size:16px;font-weight:500;color:#fff;cursor:pointer;transition:var(--t);backdrop-filter:blur(4px)}
+    .btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+    /* Banner右窗 */
+    .hero-right{flex:1;display:flex;justify-content:center;animation:fadeUp .8s ease .4s both}
+    .computer-window{width:100%;max-width:480px;background:#0F1228;border:2px solid #252A45;border-radius:20px;box-shadow:0 30px 60px rgba(0,0,0,.5);overflow:hidden;transition:var(--t)}
+    .window-top{display:flex;align-items:center;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.06)}
+    .window-top .dot{width:10px;height:10px;border-radius:50%;margin-right:6px}
+    .window-top .dot:nth-child(1){background:#FF5F57}
+    .window-top .dot:nth-child(2){background:#FEBC2E}
+    .window-top .dot:nth-child(3){background:#28C840}
+    .window-body{display:flex;padding:16px;gap:12px}
+    .window-left{width:38px;background:rgba(255,255,255,.05);border-radius:8px;display:flex;flex-direction:column;align-items:center;padding-top:8px}
+    .window-left i{color:var(--primary-light);font-size:18px;margin-bottom:18px}
+    .window-left i:nth-child(2){color:var(--accent)}
+    .window-left i:nth-child(3){color:#3B82F6}
+    .window-mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:180px}
+    .progress-ring{width:100px;height:100px;position:relative}
+    .progress-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+    .progress-ring circle{fill:none;stroke-width:6;stroke:#2D3350}
+    .progress-ring .bar{stroke:var(--primary-light);stroke-linecap:round;stroke-dasharray:250;stroke-dashoffset:60;animation:progressAnim 3s ease infinite alternate}
+    @keyframes progressAnim{from{stroke-dashoffset:150}to{stroke-dashoffset:40}}
+    .ring-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:18px;font-weight:700;color:#fff}
+    .ring-text small{display:block;font-size:10px;color:var(--text-dim);text-align:center}
+    .window-right{width:90px;background:rgba(255,255,255,.04);border-radius:8px;padding:10px 0;display:flex;flex-direction:column;align-items:center;justify-content:space-around}
+    .window-right .param{text-align:center}
+    .window-right .param small{display:block;color:var(--text-dim);font-size:10px}
+    .window-right .param b{color:#fff;font-size:16px;font-weight:700}
+    .hero-badge{position:absolute;top:20%;right:4%;background:rgba(99,102,241,.25);border-radius:50%;width:70px;height:70px;display:flex;align-items:center;justify-content:center;animation:badgePulse 4s ease infinite}
+    @keyframes badgePulse{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.15);opacity:1}}
+    /* ===== 通用模块 ===== */
+    .section{padding:90px 0;position:relative}
+    .section-header{text-align:center;margin-bottom:56px}
+    .section-header h2{font-size:clamp(26px,3vw,38px);font-weight:800;color:#fff;margin-bottom:12px;letter-spacing:1px}
+    .section-header h2 .highlight{background:linear-gradient(90deg,var(--primary-light),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .section-header p{color:var(--text-sub);font-size:16px;max-width:600px;margin:0 auto;line-height:1.8}
+    /* ===== 核心优势 ===== */
+    .advantage-section{background:linear-gradient(180deg,#0B0F2A,#0E1335);position:relative;overflow:hidden}
+    .advantage-grid{max-width:var(--content-w);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:0 20px}
+    .advantage-card{background:var(--bg-card);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-pill);padding:40px 32px;text-align:center;transition:var(--t);position:relative;overflow:hidden;min-height:260px}
+    .advantage-card::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:80px;height:2px;background:linear-gradient(90deg,transparent,var(--primary-light),transparent);opacity:0;transition:var(--t)}
+    .advantage-card:hover{transform:translateY(-8px);background:var(--bg-card-hover);border-color:rgba(99,102,241,.4);box-shadow:var(--shadow-hover)}
+    .advantage-card:hover::before{opacity:1}
+    .adv-icon{width:72px;height:72px;border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-size:30px;background:linear-gradient(135deg,rgba(99,102,241,.25),rgba(168,85,247,.25));color:var(--primary-light);transition:var(--t)}
+    .advantage-card:hover .adv-icon{transform:scale(1.1)}
+    .adv-title{font-size:20px;font-weight:700;color:#fff;margin-bottom:12px}
+    .adv-desc{font-size:14px;color:var(--text-sub);line-height:1.8}
+    /* ===== 精选视频 ===== */
+    .video-section{background:#0B0F2A}
+    .video-grid{max-width:var(--content-w);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:0 20px}
+    .video-card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);overflow:hidden;transition:var(--t);display:flex;flex-direction:column}
+    .video-card:hover{transform:translateY(-6px);border-color:rgba(99,102,241,.35);box-shadow:var(--shadow-hover)}
+    .video-thumbnail{height:190px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .video-thumbnail .cat-tag{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.6);border-radius:50px;padding:4px 14px;font-size:12px;color:#fff;display:flex;gap:6px;align-items:center;z-index:2}
+    .play-btn{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;transition:var(--t);cursor:pointer;border:2px solid rgba(255,255,255,.6);backdrop-filter:blur(4px)}
+    .play-btn i{color:#fff;font-size:22px;margin-left:3px}
+    .video-card:hover .play-btn{transform:scale(1.1);background:rgba(99,102,241,.65)}
+    .video-duration{position:absolute;bottom:10px;right:12px;background:rgba(0,0,0,.7);border-radius:8px;padding:2px 10px;font-size:12px;color:#fff}
+    .video-info{padding:20px;display:flex;flex-direction:column;flex:1}
+    .video-title{font-size:18px;font-weight:700;color:#fff;margin-bottom:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .video-desc{font-size:14px;color:var(--text-sub);line-height:1.8;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .video-meta{display:flex;gap:18px;margin-bottom:14px;font-size:13px;color:var(--text-dim)}
+    .video-meta span{display:flex;gap:5px;align-items:center}
+    .video-tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag-video{background:var(--primary);color:#fff;border-radius:50px;padding:3px 14px;font-size:12px}
+    .tag{background:rgba(255,255,255,.1);color:var(--text-sub);border-radius:50px;padding:3px 12px;font-size:12px}
+    /* ===== 相关资讯 ===== */
+    .news-section{background:linear-gradient(180deg,#0B0F2A,#0E1335)}
+    .news-grid{max-width:var(--content-w);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:28px;padding:0 20px}
+    .news-card{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);padding:24px;transition:var(--t);display:flex;flex-direction:column;min-height:220px}
+    .news-card:hover{transform:translateY(-6px);border-color:rgba(99,102,241,.35);box-shadow:var(--shadow-hover)}
+    .news-date{color:rgba(99,102,241,.75);font-size:13px;margin-bottom:10px}
+    .news-title{font-size:18px;font-weight:700;color:#fff;margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.5;min-height:54px}
+    .news-summary{font-size:14px;color:var(--text-sub);line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1;margin-bottom:16px}
+    .news-link{margin-top:auto;font-size:14px;color:var(--text-sub);transition:var(--t);align-self:flex-start}
+    .news-link:hover{color:var(--primary-light)}
+    .divider-line{width:60px;height:3px;background:linear-gradient(90deg,var(--primary),var(--accent));border-radius:50px;margin:0 auto;border:none}
+    /* ===== FAQ ===== */
+    .faq-section{background:#0B0F2A}
+    .faq-list{max-width:820px;margin:0 auto;padding:0 20px;display:flex;flex-direction:column;gap:16px}
+    .faq-item{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-card);overflow:hidden;transition:var(--t)}
+    .faq-item:hover{border-color:rgba(99,102,241,.3);box-shadow:var(--shadow)}
+    .faq-q{display:flex;align-items:center;gap:14px;padding:22px 24px;cursor:pointer;transition:var(--t)}
+    .faq-q i{color:var(--primary);font-size:20px;width:24px;text-align:center;flex-shrink:0}
+    .faq-q h3{font-size:17px;font-weight:600;color:var(--primary-light);flex:1;line-height:1.5}
+    .faq-arrow{margin-left:auto;color:var(--text-dim);transition:var(--t);font-size:14px}
+    .faq-item.active .faq-arrow{transform:rotate(180deg)}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+    .faq-a-inner{padding:0 24px 24px 62px}
+    .faq-a-inner p{font-size:15px;color:var(--text-sub);line-height:1.85;margin-bottom:8px;position:relative;padding-left:14px}
+    .faq-a-inner p::before{content:'▸';position:absolute;left:0;color:var(--primary-light)}
+    /* ===== 评论区 ===== */
+    .comment-section{background:linear-gradient(180deg,#0B0F2A,#0E1335)}
+    .comment-wrapper{max-width:var(--content-w);margin:0 auto;padding:0 20px}
+    .comment-container{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.06);border-radius:32px;padding:36px;box-shadow:var(--shadow)}
+    .comment-layout{display:flex;gap:36px}
+    .comment-form-area{flex:0 0 340px}
+    .comment-form{background:rgba(255,255,255,.04);border-radius:var(--radius-card);padding:24px;display:flex;flex-direction:column;gap:16px}
+    .comment-form input,.comment-form textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px 18px;font-size:14px;color:#fff;outline:none;transition:var(--t);font-family:inherit}
+    .comment-form input:focus,.comment-form textarea:focus{border-color:var(--primary)}
+    .comment-form input::placeholder,.comment-form textarea::placeholder{color:var(--text-dim)}
+    .comment-form textarea{height:120px;resize:vertical}
+    .comment-submit{background:linear-gradient(135deg,var(--primary),var(--accent));border:none;border-radius:50px;padding:10px 28px;font-size:15px;font-weight:600;color:#fff;cursor:pointer;transition:var(--t);display:flex;align-items:center;justify-content:center;gap:8px;align-self:flex-start}
+    .comment-submit:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(99,102,241,.4)}
+    .comment-list-area{flex:1;min-width:0}
+    .comment-list{max-height:560px;overflow-y:auto;padding-right:8px;display:flex;flex-direction:column;gap:14px;scroll-behavior:smooth}
+    .comment-list::-webkit-scrollbar{width:6px}
+    .comment-list::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:10px}
+    .comment-item{background:rgba(255,255,255,.035);border-radius:var(--radius-card);padding:18px;transition:var(--t)}
+    .comment-item:hover{background:rgba(255,255,255,.06)}
+    .comment-header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+    .comment-avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;flex-shrink:0}
+    .comment-name{font-size:14px;font-weight:600;color:#fff}
+    .comment-time{margin-left:auto;font-size:12px;color:var(--text-dim)}
+    .comment-tag-row{margin-bottom:6px}
+    .comment-tag{display:inline-flex;align-items:center;gap:4px;font-size:11px;background:rgba(99,102,241,.15);color:var(--primary-light);border-radius:50px;padding:2px 10px}
+    .comment-content{font-size:14px;color:var(--text-sub);line-height:1.75;margin-bottom:12px}
+    .comment-actions{display:flex;gap:18px;font-size:13px}
+    .comment-actions span{color:var(--text-dim);cursor:pointer;transition:var(--t);display:flex;align-items:center;gap:5px}
+    .comment-actions span:hover{color:var(--primary-light)}
+    .load-more-hint{text-align:center;margin-top:16px;color:var(--text-dim);font-size:13px;cursor:pointer;transition:var(--t)}
+    .load-more-hint:hover{color:var(--primary-light)}
+    /* ===== 页脚 ===== */
+    .site-footer{background:#070A1A;border-top:1px solid rgba(255,255,255,.06);padding:50px 20px 30px}
+    .footer-inner{max-width:var(--content-w);margin:0 auto;text-align:center}
+    .footer-brand{font-size:22px;font-weight:700;background:linear-gradient(90deg,var(--primary-light),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:10px}
+    .footer-copyright{font-size:14px;color:var(--text-dim);margin-bottom:6px}
+    .footer-disclaimer{font-size:13px;color:var(--text-dim);line-height:1.7;max-width:600px;margin:12px auto 0}
+    /* ===== 粒子背景 ===== */
+    #particleCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.5}
+    /* ===== 动画 ===== */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+    .fade-up{animation:fadeUp .6s ease both}
+    /* ===== 响应式 ===== */
+    @media(max-width:992px){
+        .advantage-grid{grid-template-columns:repeat(2,1fr)}
+        .video-grid{grid-template-columns:repeat(2,1fr)}
+        .news-grid{grid-template-columns:repeat(2,1fr)}
+        .comment-layout{flex-direction:column}
+        .comment-form-area{flex:auto}
+        .hero{height:auto;min-height:600px;padding:60px 20px}
+        .hero-container{flex-direction:column;gap:40px}
+        .hero-right{width:100%}
+        .computer-window{max-width:100%}
+    }
+    @media(max-width:640px){
+        .nav-menu{gap:12px;overflow-x:auto}
+        .nav-menu a{font-size:13px;white-space:nowrap}
+        .advantage-grid{grid-template-columns:1fr}
+        .video-grid{grid-template-columns:1fr}
+        .news-grid{grid-template-columns:1fr}
+        .section{padding:60px 0}
+        .comment-container{padding:20px}
+        .hero-left h1{font-size:28px}
+        .btn-primary,.btn-outline{padding:10px 22px;font-size:14px}
+        .faq-a-inner{padding-left:20px}
+        .window-body{min-height:200px}
+    }
+</style>
+</head>
+<body>
+<canvas id="particleCanvas"></canvas>
+<!-- ==================== 导航栏 ==================== -->
+<nav class="site-nav" id="siteNav">
+    <div class="nav-inner">
+        <a class="logo" href="/">
+            <span class="logo-icon">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="logo-text">影视仓</span>
+        </a>
+        <ul class="nav-menu">
+            <li><a href="#section-advantage" class="active">核心优势</a></li>
+            <li><a href="#section-video">精选视频</a></li>
+            <li><a href="#section-news">相关资讯</a></li>
+            <li><a href="#section-faq">常见问题</a></li>
+            <li><a href="#section-comment">留言</a></li>
+        </ul>
+    </div>
+</nav>
+<!-- ==================== 首屏Banner ==================== -->
+<section class="hero" id="hero">
+    <div class="hero-container">
+        <div class="hero-left">
+            <div class="hero-tag"><i class="fas fa-bolt"></i>🔥 新用户必看 · 配置教程</div>
+            <h1>影视仓配置地址<br><span>精选资源一站呈现</span></h1>
+            <p class="hero-desc">每日更新影视仓配置地址与接口方案，覆盖全量影视资源，支持电视盒子、手机、投影等多端设备，畅享高清流畅观影体验。</p>
+            <div class="hero-tags">
+                <span>4K高清</span><span>秒播加速</span><span>多线路切换</span><span>免费点播</span>
+            </div>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="alert('复制配置地址：https://ysc.example.com/get')"><i class="fas fa-copy"></i>&nbsp;获取配置地址</button>
+                <button class="btn-outline" onclick="document.getElementById('section-faq').scrollIntoView()">查看教程</button>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-badge"><i class="fas fa-shield-alt" style="color:#fff;font-size:24px"></i></div>
+            <div class="computer-window">
+                <div class="window-top">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    <span style="margin-left:10px;font-size:12px;color:var(--text-dim)">影视仓 · 配置管理</span>
+                </div>
+                <div class="window-body">
+                    <div class="window-left">
+                        <i class="fas fa-play-circle"></i>
+                        <i class="fas fa-list-ul"></i>
+                        <i class="fas fa-cog"></i>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="window-mid">
+                        <div class="progress-ring">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40"></circle>
+                                <circle class="bar" cx="50" cy="50" r="40"></circle>
+                            </svg>
+                            <div class="ring-text">86%<small>可用率</small></div>
+                        </div>
+                    </div>
+                    <div class="window-right">
+                        <div class="param"><small>线路</small><b>3/5</b></div>
+                        <div class="param"><small>节点</small><b>42ms</b></div>
+                        <div class="param"><small>来源</small><b>稳定</b></div>
+                        <div class="param"><small>更新</small><b>今日</b></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== 核心优势 ==================== -->
+<section class="section advantage-section" id="section-advantage">
+    <div class="section-header">
+        <h2>影视仓配置地址<span class="highlight">核心优势</span></h2>
+        <p>精选稳定接口 · 多端适配 · 极致观影体验</p>
+    </div>
+    <div class="advantage-grid">
+        <div class="advantage-card">
+            <div class="adv-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="adv-title">稳定接口</div>
+            <div class="adv-desc">采用高可用集群部署，配置地址全年在线率高达99.9%，杜绝频繁失效问题。</div>
+        </div>
+        <div class="advantage-card">
+            <div class="adv-icon"><i class="fas fa-bolt"></i></div>
+            <div class="adv-title">极速解析</div>
+            <div class="adv-desc">毫秒级响应速度，秒开即播不卡顿，支持多种清晰度自由切换。</div>
+        </div>
+        <div class="advantage-card">
+            <div class="adv-icon"><i class="fas fa-tv"></i></div>
+            <div class="adv-title">4K画质</div>
+            <div class="adv-desc">高清片源在线播放，支持HDR10+视效，带来影院级视觉体验。</div>
+        </div>
+        <div class="advantage-card">
+            <div class="adv-icon"><i class="fas fa-mobile-alt"></i></div>
+            <div class="adv-title">全端适配</div>
+            <div class="adv-desc">覆盖电视盒子、安卓手机、平板、智能投影等各类终端设备。</div>
+        </div>
+        <div class="advantage-card">
+            <div class="adv-icon"><i class="fas fa-random"></i></div>
+            <div class="adv-title">智能线路</div>
+            <div class="adv-desc">根据网络环境自动优选最佳节点，实现网络资源最大化利用。</div>
+        </div>
+        <div class="advantage-card">
+            <div class="adv-icon"><i class="fas fa-lock"></i></div>
+            <div class="adv-title">安全防护</div>
+            <div class="adv-desc">加密传输保护隐私，有效拦截恶意链接，观影更安心。</div>
+        </div>
+    </div>
+</section>
+<!-- ==================== 精选视频 ==================== -->
+<section class="section video-section" id="section-video">
+    <div class="section-header">
+        <h2>精选<span class="highlight">视频推荐</span></h2>
+        <p>热门影视大作 · 实时更新 · 任你点播</p>
+    </div>
+    <div class="video-grid">
+        <div class="video-card">
+            <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)">
+                <span class="cat-tag"><i class="fas fa-film"></i>科幻</span>
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+                <span class="video-duration">178分钟</span>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title">流浪地球2</h3>
+                <p class="video-desc">太阳危机即将来袭，人类启动流浪地球计划，开启2500年的宇宙之旅。</p>
+                <div class="video-meta"><span><i class="fas fa-eye"></i>2.3万</span><span><i class="fas fa-thumbs-up"></i>512</span></div>
+                <div class="video-tags"><span class="tag-video">4K</span><span class="tag">科幻</span><span class="tag">灾难</span></div>
+            </div>
+        </div>
+        <div class="video-card">
+            <div class="video-thumbnail" style="background:linear-gradient(135deg,#2b1b3d,#3b1f5e,#4a2c7a)">
+                <span class="cat-tag"><i class="fas fa-tv"></i>剧集</span>
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+                <span class="video-duration">12集全</span>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title">漫长的季节</h3>
+                <p class="video-desc">一个小镇上的悬疑谜案，跨越二十年的秘密与真相层层揭开。</p>
+                <div class="video-meta"><span><i class="fas fa-eye"></i>1.8万</span><span><i class="fas fa-thumbs-up"></i>436</span></div>
+                <div class="video-tags"><span class="tag-video">豆瓣高分</span><span class="tag">悬疑</span><span class="tag">犯罪</span></div>
+            </div>
+        </div>
+        <div class="video-card">
+            <div class="video-thumbnail" style="background:linear-gradient(135deg,#141e30,#1c2e4a,#243b55)">
+                <span class="cat-tag"><i class="fas fa-tv"></i>剧集</span>
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+                <span class="video-duration">39集全</span>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title">狂飙</h3>
+                <p class="video-desc">刑警与黑恶势力的正邪较量，反腐倡廉的正义之战热血上演。</p>
+                <div class="video-meta"><span><i class="fas fa-eye"></i>2.1万</span><span><i class="fas fa-thumbs-up"></i>623</span></div>
+                <div class="video-tags"><span class="tag-video">热播</span><span class="tag">刑侦</span><span class="tag">剧情</span></div>
+            </div>
+        </div>
+        <div class="video-card">
+            <div class="video-thumbnail" style="background:linear-gradient(135deg,#0f2027,#203a43,#2c5364)">
+                <span class="cat-tag"><i class="fas fa-film"></i>科幻</span>
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+                <span class="video-duration">30集全</span>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title">三体</h3>
+                <p class="video-desc">地球文明与三体文明的首次交锋，一场跨越世纪的星际博弈。</p>
+                <div class="video-meta"><span><i class="fas fa-eye"></i>1.6万</span><span><i class="fas fa-thumbs-up"></i>388</span></div>
+                <div class="video-tags"><span class="tag-video">科幻</span><span class="tag">IP改编</span></div>
+            </div>
+        </div>
+        <div class="video-card">
+            <div class="video-thumbnail" style="background:linear-gradient(135deg,#4a1a1a,#6b1f1f,#8b2525)">
+                <span class="cat-tag"><i class="fas fa-film"></i>古装</span>
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+                <span class="video-duration">159分钟</span>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title">满江红</h3>
+                <p class="video-desc">一场惊天阴谋背后的家国情怀，岳飞的《满江红》荡气回肠。</p>
+                <div class="video-meta"><span><i class="fas fa-eye"></i>1.4万</span><span><i class="fas fa-thumbs-up"></i>312</span></div>
+                <div class="video-tags"><span class="tag-video">票房口碑</span><span class="tag">悬疑</span><span class="tag">喜剧</span></div>
+            </div>
+        </div>
+        <div class="video-card">
+            <div class="video-thumbnail" style="background:linear-gradient(135deg,#0b1d3a,#123b70,#1a4d8f)">
+                <span class="cat-tag"><i class="fas fa-film"></i>科幻</span>
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+                <span class="video-duration">192分钟</span>
+            </div>
+            <div class="video-info">
+                <h3 class="video-title">阿凡达2</h3>
+                <p class="video-desc">杰克·萨利与纳美人的家庭保卫战，潘多拉星球的壮丽盛景再登银幕。</p>
+                <div class="video-meta"><span><i class="fas fa-eye"></i>2.6万</span><span><i class="fas fa-thumbs-up"></i>748</span></div>
+                <div class="video-tags"><span class="tag-video">3D</span><span class="tag">冒险</span><span class="tag">神作</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== 相关资讯 ==================== -->
+<section class="section news-section" id="section-news">
+    <div class="section-header">
+        <h2>相关资讯</h2>
+        <p>行业动态 · 配置指南 · 实用技巧</p>
+        <hr class="divider-line" style="margin-top:20px">
+    </div>
+    <div class="news-grid">
+        <div class="news-card">
+            <div class="news-date">2026-01-28</div>
+            <h3 class="news-title">影视仓配置地址2026年最新整理汇总</h3>
+            <p class="news-summary">近期影视仓配置地址更新频繁，本文整理了2026年1月最新可用配置方案，涵盖多个线路节点供用户选择。</p>
+            <a href="#" class="news-link">查看详情 →</a>
+        </div>
+        <div class="news-card">
+            <div class="news-date">2026-01-25</div>
+            <h3 class="news-title">电视盒子最佳配置方案推荐</h3>
+            <p class="news-summary">不同品牌电视盒子在影视仓配置上有所差异，了解这些设置技巧，让你的观影更流畅。</p>
+            <a href="#" class="news-link">查看详情 →</a>
+        </div>
+        <div class="news-card">
+            <div class="news-date">2026-01-20</div>
+            <h3 class="news-title">从影视仓看智能电视应用发展趋势</h3>
+            <p class="news-summary">随着智能电视普及，聚合类影视应用正在改变家庭观影方式，本文深度分析行业趋势。</p>
+            <a href="#" class="news-link">查看详情 →</a>
+        </div>
+        <div class="news-card">
+            <div class="news-date">2026-01-16</div>
+            <h3 class="news-title">4K蓝光原盘观影配置指南</h3>
+            <p class="news-summary">想要体验4K蓝光画质？从设备支持到带宽要求，一份完整的观影配置清单送给你。</p>
+            <a href="#" class="news-link">查看详情 →</a>
+        </div>
+        <div class="news-card">
+            <div class="news-date">2026-01-12</div>
+            <h3 class="news-title">影视仓多线路切换原理解析</h3>
+            <p class="news-summary">多线路切换如何实现？负载均衡与智能选路机制揭秘，让你了解背后的技术。</p>
+            <a href="#" class="news-link">查看详情 →</a>
+        </div>
+        <div class="news-card">
+            <div class="news-date">2026-01-08</div>
+            <h3 class="news-title">智能电视安装影视仓详细步骤教程</h3>
+            <p class="news-summary">通过U盘或应用商店安装影视仓的详细操作指南，附常见问题排查方法。</p>
+            <a href="#" class="news-link">查看详情 →</a>
+        </div>
+    </div>
+</section>
+<!-- ==================== 常见问题 ==================== -->
+<section class="section faq-section" id="section-faq">
+    <div class="section-header">
+        <h2>常见问题<span class="highlight">FAQ</span></h2>
+        <p>解答你关于影视仓配置地址的疑问</p>
+    </div>
+    <div class="faq-list">
+        <div class="faq-item active">
+            <div class="faq-q">
+                <i class="fas fa-question-circle"></i>
+                <h3>影视仓配置地址为什么需要定期更新？</h3>
+                <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-a" style="max-height:300px">
+                <div class="faq-a-inner">
+                    <p>影视仓配置地址由内容分发网络动态分配，特殊时期会受到域名污染与封锁影响。</p>
+                    <p>部分接口服务商为保证安全性，会定期轮换服务器节点，旧地址随之失效。</p>
+                    <p>多线路管理机制要求不同线路对应不同配置地址，更新频率与线路数量正相关。</p>
+                    <p>用户设备本地缓存了旧DNS解析，当日志更新时需刷新配置才能重新建立连接。</p>
+                    <p>页面每日监测所有已知配置可用率，发现失效立即替换为备用节点并同步更新。</p>
+                </div>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">
+                <i class="fas fa-question-circle"></i>
+                <h3>影视仓支持哪些设备安装使用？</h3>
+                <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-a">
+                <div class="faq-a-inner">
+                    <p>安卓智能手机、平板电脑均可直接下载安装影视仓APK客户端。</p>
+                    <p>智能电视与电视盒子需通过U盘或当贝市场安装，支持Android 5.0以上系统。</p>
+                    <p>部分智能投影仪（如极米、当贝）内置应用商店可直接搜索下载。</p>
+                    <p>Windows电脑可通过安卓模拟器（如雷电模拟器）运行影视仓应用。</p>
+                    <p>苹果iOS设备需通过侧载Sideloadly或AltStore方式安装，证书需定期刷新。</p>
+                </div>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">
+                <i class="fas fa-question-circle"></i>
+                <h3>影视仓的片源画质如何保证？</h3>
+                <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-a">
+                <div class="faq-a-inner">
+                    <p>片源来自多个合作内容分发网络，提供1080P、2K、4K等不同清晰度选项。</p>
+                    <p>平台自动匹配用户设备屏幕分辨率与带宽情况，推荐最优播放档位。</p>
+                    <p>4K片源码率可达50Mbps以上，需保障20Mbps以上稳定网络带宽。</p>
+                    <p>每日平均更新超200部最新影视内容，热门资源同步院线档期上线。</p>
+                    <p>支持HDR10+高动态范围技术，兼容杜比全景声多声道音频输出。</p>
+                </div>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">
+                <i class="fas fa-question-circle"></i>
+                <h3>影视仓配置地址失效后该怎么办？</h3>
+                <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-a">
+                <div class="faq-a-inner">
+                    <p>检查设备系统时间是否准确，时间偏差会导致SSL证书校验失败，配置无法连接。</p>
+                    <p>访问本站获取最新配置地址，替换影视仓设置中的旧地址即可恢复服务。</p>
+                    <p>尝试切换影视仓应用内的线路节点，不同线路地址可互为备份。</p>
+                    <p>清除影视仓应用缓存数据后重新填写配置地址，可解决许多异常问题。</p>
+                    <p>定期关注影视仓官方公告栏，重大更新前通常有提前通知与备用方案。</p>
+                </div>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">
+                <i class="fas fa-question-circle"></i>
+                <h3>影视仓的多线路切换是什么原理？</h3>
+                <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-a">
+                <div class="faq-a-inner">
+                    <p>多条线路对应不同的内容分发节点，当某条线路繁忙或故障时自动切换至备用线路。</p>
+                    <p>线路选择基于延迟测量、丢包率、带宽余量等指标综合排序，确保最优体验。</p>
+                    <p>负载均衡机制将用户请求分散到多个服务器，避免单点过载导致卡顿。</p>
+                    <p>智能线路模式会在播放过程中动态调整，无需手动干预即可保持流畅。</p>
+                    <p>部分线路专门针对特定运营商网络优化，如移动、联通、电信均有专属节点。</p>
+                </div>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">
+                <i class="fas fa-question-circle"></i>
+                <h3>使用影视仓观看影视内容安全吗？</h3>
+                <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span>
+            </div>
+            <div class="faq-a">
+                <div class="faq-a-inner">
+                    <p>影视仓本身不产生内容，仅提供播放器功能，用户应选择正规合法片源。</p>
+                    <p>应用采用加密传输协议，有效保护用户浏览记录不被第三方窃取。</p>
+                    <p>内置恶意链接拦截模块，自动屏蔽广告弹窗及钓鱼风险页面。</p>
+                    <p>建议从官方渠道下载影视仓客户端，避免使用来路不明的破解版本。</p>
+                    <p>在配置地址时注意域名合法性，拒绝来源不明的推荐链接。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== 评论留言 ==================== -->
+<section class="section comment-section" id="section-comment">
+    <div class="section-header">
+        <h2>用户留言</h2>
+        <p>你的反馈是我们进步的动力</p>
+        <hr class="divider-line" style="margin-top:20px">
+    </div>
+    <div class="comment-wrapper">
+        <div class="comment-container">
+            <div class="comment-layout">
+                <div class="comment-form-area">
+                    <div class="comment-form">
+                        <input type="text" placeholder="你的昵称" maxlength="20">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="comment-submit"><i class="fas fa-arrow-up"></i>发布留言</button>
+                    </div>
+                </div>
+                <div class="comment-list-area">
+                    <div class="comment-list" id="commentList"></div>
+                    <div class="load-more-hint" onclick="loadMoreComments()"><i class="fas fa-chevron-down"></i>&nbsp;向下滑动查看更多留言</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== 页脚 ==================== -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">影视仓配置</div>
+        <p class="footer-copyright">© 2026 影视仓配置地址 · 版权所有</p>
+        <p class="footer-disclaimer">免责声明：本站仅提供技术交流信息，不提供任何影视资源下载服务。用户使用影视仓时请遵守相关法律法规，本站不对任何用户行为承担责任。</p>
+    </div>
+</footer>
+<!-- ==================== JSON-LD结构化数据 ==================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "影视仓配置地址为什么需要定期更新？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "影视仓配置地址由内容分发网络动态分配，特殊时期会受到域名污染与封锁影响。部分接口服务商为保证安全性，会定期轮换服务器节点，旧地址随之失效。多线路管理机制要求不同线路对应不同配置地址，更新频率与线路数量正相关。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "影视仓支持哪些设备安装使用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "安卓智能手机、平板电脑均可直接下载安装影视仓APK客户端。智能电视与电视盒子需通过U盘或当贝市场安装，支持Android 5.0以上系统。部分智能投影仪内置应用商店可直接搜索下载。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "影视仓的片源画质如何保证？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "片源来自多个合作内容分发网络，提供1080P、2K、4K等不同清晰度选项。平台自动匹配用户设备屏幕分辨率与带宽情况，推荐最优播放档位。4K片源码率可达50Mbps以上，需保障20Mbps以上稳定网络带宽。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "影视仓配置地址失效后该怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "检查设备系统时间是否准确，时间偏差会导致SSL证书校验失败。访问本站获取最新配置地址，替换影视仓设置中的旧地址即可恢复服务。尝试切换影视仓应用内的线路节点，不同线路地址可互为备份。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "影视仓的多线路切换是什么原理？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "多条线路对应不同的内容分发节点，当某条线路繁忙或故障时自动切换至备用线路。线路选择基于延迟测量、丢包率、带宽余量等指标综合排序，确保最优体验。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "使用影视仓观看影视内容安全吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "影视仓本身不产生内容，仅提供播放器功能，用户应选择正规合法片源。应用采用加密传输协议，有效保护用户浏览记录不被第三方窃取。内置恶意链接拦截模块，自动屏蔽广告弹窗及钓鱼风险页面。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "精选视频推荐",
+  "description": "影视仓配置地址精选热门影视资源，涵盖科幻、悬疑、古装等题材，支持4K高清播放。",
+  "thumbnailUrl": "/images/video-thumb.jpg",
+  "uploadDate": "2026-01-28",
+  "publisher": {
+    "@type": "Organization",
+    "name": "影视仓配置"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "影视仓配置地址2026年最新整理汇总",
+  "description": "近期影视仓配置地址更新频繁，本文整理了2026年1月最新可用配置方案，涵盖多个线路节点供用户选择。",
+  "datePublished": "2026-01-28",
+  "author": {
+    "@type": "Organization",
+    "name": "影视仓配置"
+  }
+}
+</script>
+<!-- ==================== 自定义JavaScript ==================== -->
+<script>
+// 粒子背景
+(function(){
+    const canvas=document.getElementById('particleCanvas');
+    const ctx=canvas.getContext('2d');
+    let w,h;const particles=[];
+    function resize(){
+        w=canvas.width=window.innerWidth;h=canvas.height=window.innerHeight;
+    }
+    resize();window.addEventListener('resize',resize);
+    const colors=['99,102,241','168,85,247','59,130,246'];
+    for(let i=0;i<45;i++){
+        particles.push({
+            x:Math.random()*w,y:Math.random()*h,
+            vx:(Math.random()-.5)*.6,vy:(Math.random()-.5)*.6,
+            r:Math.random()*2.4+.6,c:colors[Math.floor(Math.random()*colors.length)],a:Math.random()*.5+.2
+        });
+    }
+    function draw(){
+        ctx.clearRect(0,0,w,h);
+        particles.forEach(p=>{
+            p.x+=p.vx;p.y+=p.vy;
+            if(p.x<0||p.x>w)p.vx*=-1;
+            if(p.y<0||p.y>h)p.vy*=-1;
+            ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+            ctx.fillStyle='rgba('+p.c+','+p.a+')';ctx.fill();
+        });
+        requestAnimationFrame(draw);
+    }
+    draw();
+})();
+// FAQ手风琴
+document.querySelectorAll('.faq-item').forEach(item=>{
+    const q=item.querySelector('.faq-q');
+    q.addEventListener('click',()=>{
+        const isActive=item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(i=>{
+            i.classList.remove('active');
+            i.querySelector('.faq-a').style.maxHeight=null;
+        });
+        if(!isActive){
+            item.classList.add('active');
+            const a=item.querySelector('.faq-a');
+            a.style.maxHeight=a.scrollHeight+'px';
+        }
+    });
+});
+// 评论动态生成
+(function(){
+    const list=document.getElementById('commentList');
+    const names=['追剧小王子','柠檬不酸','剧荒猎人','深夜看片机','影视狂魔','小鱼儿','沉默的观众','夜色温柔','西瓜太郎','喵呜看电影','萝卜蹲坑','银河放映员','暴走的土豆','吃瓜群众甲','老张爱追剧','紫月星辰','浪里小白条','吃土少女','剧毒患者','沙发土豆'];
+    const tags=['热议','理性','热门','观点','精彩','讨论','催更','好评'];
+    const contents=[
+        '这片子质感真的绝了，全程无尿点，特别是后半段的转折，看得我鸡皮疙瘩都起来了！',
+        '影视仓配置地址保存了，之前一直在找稳定可用的，希望这个能持久一点。',
+        '画质很清晰，4K确实给力，看着就是舒服。',
+        '剧情有点拖沓，但整体还行，消磨时间不错。',
+        '求更新更多悬疑类型的电影！最近剧荒了。',
+        '电视盒子安装后运行很流畅，没有闪退现象，点赞。',
+        '多线路切换功能真不错，卡了就切，基本不用等待。',
+        '希望增加一些经典老片的修复版，画质提升后观感完全不一样了。',
+        '这个配置地址比之前用的稳定多了，已经用了两周没出问题。',
+        '总体不错，就是部分片源加载稍慢，能优化一下更好。',
+        '什么时候能上《流浪地球3》？期待好久了！',
+        '界面简洁清爽，比某些全家桶应用良心太多。',
+        '字幕切换功能好用，双语字幕对学英语很有帮助。',
+        '看美剧超方便，更新很及时，基本和国外同步。',
+        '内存占用小，不卡顿，老电视用着也不费劲。',
+        '希望增加弹幕功能，看剧有人一起讨论才有意思。',
+        '价格实惠，比去电影院划算多了，周末就靠它了。',
+        '操作简单，父母也会用，界面字体够大，赞一个。',
+        '客服响应很快，反馈问题当天就解决了。',
+        '片库太丰富了，感觉一辈子都看不完，哈哈。'
+    ];
+    let comments=[];
+    // 生成50条评论
+    const now=new Date('2026-01-29T10:00:00');
+    for(let i=0;i<50;i++){
+        const nick=names[Math.floor(Math.random()*names.length)]+((Math.random()*100)|0);
+        const daysAgo=Math.floor(Math.random()*30);
+        const hours=Math.floor(Math.random()*24);
+        const mins=Math.floor(Math.random()*60);
+        const d=new Date(now);d.setDate(d.getDate()-daysAgo);d.setHours(hours,mins);
+        const pad=n=>String(n).padStart(2,'0');
+        const dateStr=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+        const content=contents[Math.floor(Math.random()*contents.length)];
+        const tag=tags[Math.floor(Math.random()*tags.length)];
+        comments.push({
+            nick,
+            date:dateStr,
+            tag,
+            content,
+            likes:(Math.random()*1000)|0,
+            replies:(Math.random()*50)|0
+        });
+    }
+    // 按时间降序
+    comments.sort((a,b)=>new Date(b.date)-new Date(a.date));
+    function renderComment(c){
+        const el=document.createElement('div');
+        el.className='comment-item';
+        const avatarBg=['#6366F1','#A855F7','#3B82F6','#10B981','#F59E0B'];
+        const bg=avatarBg[Math.floor(Math.random()*avatarBg.length)];
+        el.innerHTML=`
+            <div class="comment-header">
+                <div class="comment-avatar" style="background:${bg}">${c.nick.charAt(0)}</div>
+                <span class="comment-name">${c.nick}</span>
+                <span class="comment-time">${c.date}</span>
+            </div>
+            <div class="comment-tag-row"><span class="comment-tag"><i class="fas fa-tag"></i>${c.tag}</span></div>
+            <div class="comment-content">${c.content}</div>
+            <div class="comment-actions">
+                <span><i class="fas fa-thumbs-up"></i>${c.likes}</span>
+                <span><i class="fas fa-comment"></i>${c.replies}</span>
+            </div>
+        `;
+        return el;
+    }
+    let visible=10;
+    function appendMore(){
+        const frag=document.createDocumentFragment();
+        for(let i=visible-10;i<visible&&i<comments.length;i++){
+            frag.appendChild(renderComment(comments[i]));
+        }
+        list.appendChild(frag);
+    }
+    window.loadMoreComments=function(){
+        if(visible>=comments.length){
+            document.querySelector('.load-more-hint').style.opacity='.5';
+            return;
+        }
+        visible=Math.min(visible+5,comments.length);
+        appendMore();
+    };
+    appendMore();
+    // 发布留言
+    document.querySelector('.comment-submit').addEventListener('click',function(){
+        const input=document.querySelector('.comment-form input');
+        const textarea=document.querySelector('.comment-form textarea');
+        const nick=input.value.trim()||'匿名用户';
+        const content=textarea.value.trim();
+        if(!content){alert('请输入留言内容');return;}
+        const pad=n=>String(n).padStart(2,'0');
+        const now=new Date();
+        const dateStr=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate())+' '+pad(now.getHours())+':'+pad(now.getMinutes());
+        const newC={nick,date:dateStr,tag:'热议',content,likes:0,replies:0};
+        comments.unshift(newC);
+        list.insertBefore(renderComment(newC),list.firstChild);
+        input.value='';textarea.value='';
+        visible++;
+    });
+})();
+// 导航栏高亮
+(function(){
+    const sections=document.querySelectorAll('section[id]');
+    const navLinks=document.querySelectorAll('.nav-menu a');
+    const observer=new IntersectionObserver(entries=>{
+        entries.forEach(e=>{
+            if(e.isIntersecting){
+                navLinks.forEach(l=>l.classList.remove('active'));
+                const link=document.querySelector(`.nav-menu a[href="#${e.target.id}"]`);
+                if(link)link.classList.add('active');
+            }
+        });
+    },{rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(s=>observer.observe(s));
+})();
+</script>
+</body>
+</html>
